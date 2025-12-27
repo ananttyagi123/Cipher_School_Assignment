@@ -1,0 +1,417 @@
+.attempt-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 24px;
+  color: #333;
+}
+
+.attempt-header {
+  max-width: 1200px;
+  margin: 0 auto 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.back-btn {
+  padding: 8px 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #555;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.back-btn:hover {
+  background: #f8f8f8;
+}
+
+.assignment-title {
+  flex: 1;
+  font-size: 1.75rem;
+  margin: 0;
+  color: #2c5aa0;
+}
+
+.difficulty-badge {
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.difficulty-badge.easy {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.difficulty-badge.medium {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.difficulty-badge.hard {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.attempt-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e8e8e8;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #2c5aa0;
+  font-weight: 600;
+}
+
+.card-content {
+  color: #555;
+}
+
+.question-card {
+  border-left: 4px solid #ff9800;
+}
+
+.data-viewer-card {
+  max-height: 500px;
+  overflow-y: auto;
+  border-left: 4px solid #2196f3;
+}
+
+.editor-card {
+  border-left: 4px solid #4caf50;
+}
+
+.results-card {
+  max-height: 400px;
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid #9c27b0;
+}
+
+.question-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+  color: #444;
+}
+
+.hint-btn {
+  padding: 8px 16px;
+  background: #ff9800;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.hint-btn:hover:not(:disabled) {
+  background: #f57c00;
+}
+
+.hint-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.hint-box {
+  margin-top: 16px;
+  padding: 12px;
+  background: #fff9e6;
+  border-left: 4px solid #ff9800;
+  border-radius: 6px;
+  color: #856404;
+}
+
+.hint-box strong {
+  color: #f57c00;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.table-schema {
+  margin-bottom: 24px;
+}
+
+.table-schema:last-child {
+  margin-bottom: 0;
+}
+
+.table-name {
+  font-size: 1.1rem;
+  color: #2196f3;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.schema-section,
+.sample-data-section {
+  margin-bottom: 20px;
+}
+
+.schema-section h4,
+.sample-data-section h4 {
+  color: #666;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.schema-table,
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.schema-table thead,
+.data-table thead {
+  background: #f5f5f5;
+}
+
+.schema-table th,
+.data-table th {
+  padding: 12px;
+  text-align: left;
+  color: #2c5aa0;
+  font-weight: 600;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.schema-table td,
+.data-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+}
+
+.schema-table tr:hover,
+.data-table tr:hover {
+  background: #f9f9f9;
+}
+
+.data-table-wrapper {
+  max-height: 250px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.editor-wrapper {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.execute-btn {
+  padding: 8px 20px;
+  background: #4caf50;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.execute-btn:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.execute-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  margin-top: 12px;
+  padding: 12px;
+  background: #ffebee;
+  border-left: 4px solid #f44336;
+  border-radius: 6px;
+  color: #c62828;
+}
+
+.results-card .card-content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.row-count {
+  padding: 4px 10px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.results-wrapper {
+  flex: 1;
+  overflow: auto;
+}
+
+.results-table-wrapper {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.results-table thead {
+  position: sticky;
+  top: 0;
+  background: #f5f5f5;
+  z-index: 10;
+}
+
+.results-table th {
+  padding: 12px;
+  text-align: left;
+  color: #2c5aa0;
+  font-weight: 600;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.results-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+}
+
+.results-table tr:hover {
+  background: #f9f9f9;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 20px;
+}
+
+.no-results {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+.no-results-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  color: #bbb;
+  font-style: italic;
+}
+
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: #666;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.tab-buttons button {
+  padding: 6px 12px;
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  color: #555;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.tab-buttons button:hover {
+  background: #e8e8e8;
+}
+
+.tab-buttons button.active {
+  background: #2196f3;
+  color: #fff;
+  border-color: #2196f3;
+}
+
+@media (max-width: 768px) {
+  .attempt-page {
+    padding: 16px;
+  }
+
+  .attempt-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .assignment-title {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card-header h2 {
+    font-size: 1.1rem;
+  }
+}
