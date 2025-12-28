@@ -83,9 +83,7 @@ function AttemptAssignment() {
       .finally(() => {
         setLoadingAssignment(false);
       });
-  }, [id]);
-
-  const handleExecuteQuery = async () => {
+  }, [id]);                                                                                                                                      const handleExecuteQuery = async () => {
     if (!sqlQuery.trim()) {
       setError("Please enter a SQL query");
       return;
